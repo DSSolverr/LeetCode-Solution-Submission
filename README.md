@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -667,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/0295-find-median-from-data-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/DSSolverr/LeetCode-Solution-Submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Design
 |  |
 | ------- |
